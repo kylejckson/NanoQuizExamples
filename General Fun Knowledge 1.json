@@ -1,0 +1,147 @@
+{
+  "title": "Fun General Knowledge 1",
+  "defaultTimeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which country consumes the most chocolate per capita?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Germany" },
+        { "id": "b", "label": "Switzerland" },
+        { "id": "c", "label": "USA" },
+        { "id": "d", "label": "Belgium" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q2",
+      "text": "What is the capital city of Mongolia?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Ulaanbaatar" },
+        { "id": "b", "label": "Astana" },
+        { "id": "c", "label": "Tashkent" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q3",
+      "text": "Which of these is a fake law in Australia?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "It's illegal to wear hot pink pants after midday on Sundays" },
+        { "id": "b", "label": "You must close your garage door before sunset" },
+        { "id": "c", "label": "You can't possess more than 50kg of potatoes in Western Australia" },
+        { "id": "d", "label": "It's illegal to vacuum between 10pm and 6am in Victoria" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q4",
+      "text": "Which famous song begins with the lyrics: 'Is this the real life? Is this just fantasy?'",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Bohemian Rhapsody" },
+        { "id": "b", "label": "Imagine" },
+        { "id": "c", "label": "Hotel California" },
+        { "id": "d", "label": "Let It Be" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q5",
+      "text": "What is the most watched movie of all time (based on global viewership)?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Titanic" },
+        { "id": "b", "label": "Avatar" },
+        { "id": "c", "label": "The Lion King" },
+        { "id": "d", "label": "The Wizard of Oz" }
+      ],
+      "correctOptionIds": ["d"]
+    },
+    {
+      "id": "q6",
+      "text": "Which country has the most islands?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Indonesia" },
+        { "id": "b", "label": "Canada" },
+        { "id": "c", "label": "Sweden" },
+        { "id": "d", "label": "Philippines" }
+      ],
+      "correctOptionIds": ["c"]
+    },
+    {
+      "id": "q7",
+      "text": "Which planet spins backwards compared to the others?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Venus" },
+        { "id": "b", "label": "Mars" },
+        { "id": "c", "label": "Jupiter" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q8",
+      "text": "Which of these animals cannot jump?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Elephant" },
+        { "id": "b", "label": "Hippo" },
+        { "id": "c", "label": "Rhino" },
+        { "id": "d", "label": "Giraffe" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q9",
+      "text": "Which country invented ice cream?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Italy" },
+        { "id": "b", "label": "China" },
+        { "id": "c", "label": "France" },
+        { "id": "d", "label": "USA" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q10",
+      "text": "Which of these is NOT a real fruit?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Durian" },
+        { "id": "b", "label": "Dragonfruit" },
+        { "id": "c", "label": "Moonberry" },
+        { "id": "d", "label": "Rambutan" }
+      ],
+      "correctOptionIds": ["c"]
+    },
+    {
+      "id": "q11",
+      "text": "Which country has the most volcanoes?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Japan" },
+        { "id": "b", "label": "Indonesia" },
+        { "id": "c", "label": "USA" },
+        { "id": "d", "label": "Philippines" }
+      ],
+      "correctOptionIds": ["b"]
+    }
+  ]
+}

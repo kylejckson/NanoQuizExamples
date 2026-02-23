@@ -1,0 +1,134 @@
+{
+  "title": "Fun General Knowledge 1",
+  "defaultTimeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which country has the most pyramids in the world?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Egypt" },
+        { "id": "b", "label": "Mexico" },
+        { "id": "c", "label": "Sudan" },
+        { "id": "d", "label": "Peru" }
+      ],
+      "correctOptionIds": ["c"]
+    },
+    {
+      "id": "q2",
+      "text": "Which famous novel starts with the line: 'Call me Ishmael'?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Moby-Dick" },
+        { "id": "b", "label": "The Old Man and the Sea" },
+        { "id": "c", "label": "Treasure Island" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q3",
+      "text": "Which of these is NOT a real capital city?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Vaduz" },
+        { "id": "b", "label": "Funafuti" },
+        { "id": "c", "label": "Eloria" },
+        { "id": "d", "label": "Thimphu" }
+      ],
+      "correctOptionIds": ["c"]
+    },
+    {
+      "id": "q4",
+      "text": "Which country banned chewing gum in 1992?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Singapore" },
+        { "id": "b", "label": "Japan" },
+        { "id": "c", "label": "South Korea" },
+        { "id": "d", "label": "Thailand" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q5",
+      "text": "Which of these is the most streamed song on Spotify (as of 2025)?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Blinding Lights – The Weeknd" },
+        { "id": "b", "label": "Shape of You – Ed Sheeran" },
+        { "id": "c", "label": "Dance Monkey – Tones and I" },
+        { "id": "d", "label": "Bad Guy – Billie Eilish" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q6",
+      "text": "Which of these is a real law in Western Australia?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "You can't own more than 50kg of potatoes" },
+        { "id": "b", "label": "You must wear a hat when crossing a bridge" },
+        { "id": "c", "label": "You can't whistle after 9pm" },
+        { "id": "d", "label": "You must greet kangaroos with a wave" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q7",
+      "text": "Which country has the most official languages?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "India" },
+        { "id": "b", "label": "South Africa" },
+        { "id": "c", "label": "Switzerland" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q8",
+      "text": "Which of these foods was originally used as currency?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Salt" },
+        { "id": "b", "label": "Chocolate" },
+        { "id": "c", "label": "Rice" },
+        { "id": "d", "label": "Cheese" }
+      ],
+      "correctOptionIds": ["a", "b"]
+    },
+    {
+      "id": "q9",
+      "text": "Which of these is the smallest country by area?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Monaco" },
+        { "id": "b", "label": "San Marino" },
+        { "id": "c", "label": "Vatican City" },
+        { "id": "d", "label": "Liechtenstein" }
+      ],
+      "correctOptionIds": ["c"]
+    },
+    {
+      "id": "q10",
+      "text": "Which of these animals can survive being frozen solid?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Wood Frog" },
+        { "id": "b", "label": "Penguin" },
+        { "id": "c", "label": "Polar Bear" },
+        { "id": "d", "label": "Seal" }
+      ],
+      "correctOptionIds": ["a"]
+    }
+  ]
+}

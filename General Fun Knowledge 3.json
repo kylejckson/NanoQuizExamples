@@ -1,0 +1,136 @@
+{
+  "title": "Fun General Knowledge 1: The Weird Edition",
+  "defaultTimeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which animal can hold its breath longer than a dolphin?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Sloth" },
+        { "id": "b", "label": "Penguin" },
+        { "id": "c", "label": "Capybara" },
+        { "id": "d", "label": "Goldfish" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q2",
+      "text": "What was banned in Indonesia for 'promoting witchcraft'?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Pokemon" },
+        { "id": "b", "label": "Bubble tea" },
+        { "id": "c", "label": "Harry Potter glasses" },
+        { "id": "d", "label": "Left-handed scissors" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q3",
+      "text": "Which of these is a real town name in the USA?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Truth or Consequences" },
+        { "id": "b", "label": "Definitely Not A Cult" },
+        { "id": "c", "label": "Banana Hammock" },
+        { "id": "d", "label": "Soggy Bottom" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q4",
+      "text": "Which of these was once used as toothpaste?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Crushed oyster shells" },
+        { "id": "b", "label": "Mashed potatoes" },
+        { "id": "c", "label": "Spider silk" },
+        { "id": "d", "label": "Cactus juice" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q5",
+      "text": "Which of these is the name of a real professional sport?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Chess boxing" },
+        { "id": "b", "label": "Competitive napping" },
+        { "id": "c", "label": "Extreme ironing" },
+        { "id": "d", "label": "Underwater karaoke" }
+      ],
+      "correctOptionIds": ["a", "c"]
+    },
+    {
+      "id": "q6",
+      "text": "Which of these is a real law in Victoria, Australia?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "You can't change a lightbulb unless you're a licensed electrician" },
+        { "id": "b", "label": "You must sing the national anthem before eating Vegemite" },
+        { "id": "c", "label": "You can't own more than 3 inflatable flamingos" },
+        { "id": "d", "label": "You must wear shoes while driving a kangaroo" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q7",
+      "text": "Which of these was a rejected Olympic sport?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Tug of war" },
+        { "id": "b", "label": "Live pigeon shooting" },
+        { "id": "c", "label": "Speed knitting" },
+        { "id": "d", "label": "Competitive sneezing" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q8",
+      "text": "Which of these foods has been to space?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Tortilla" },
+        { "id": "b", "label": "Pizza" },
+        { "id": "c", "label": "Sushi" },
+        { "id": "d", "label": "Pineapple upside-down cake" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q9",
+      "text": "Which of these is the name of a real phobia?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Arachibutyrophobia – fear of peanut butter sticking to the roof of your mouth" },
+        { "id": "b", "label": "Sockophobia – fear of mismatched socks" },
+        { "id": "c", "label": "Toiletpaperaphobia – fear of running out of toilet paper" },
+        { "id": "d", "label": "Yawnophobia – fear of contagious yawns" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q10",
+      "text": "Which of these was once considered a cure for baldness?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Goose droppings" },
+        { "id": "b", "label": "Onion juice" },
+        { "id": "c", "label": "Bear fat" },
+        { "id": "d", "label": "All of the above" }
+      ],
+      "correctOptionIds": ["d"]
+    }
+  ]
+}

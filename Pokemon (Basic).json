@@ -1,0 +1,118 @@
+{
+  "title": "Pokémon Basics Quiz",
+  "defaultTimeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which Pokémon is the mascot of the franchise?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Pikachu" },
+        { "id": "b", "label": "Charmander" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q2",
+      "text": "Which type is Bulbasaur?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20, 
+      "options": [
+        { "id": "a", "label": "Fire" },
+        { "id": "b", "label": "Grass/Poison" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q3",
+      "text": "Which Pokémon evolves into Charizard?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Charmander" },
+        { "id": "b", "label": "Squirtle" },
+        { "id": "c", "label": "Bulbasaur" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q4",
+      "text": "Which Pokémon is known for sleeping a lot?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Snorlax" },
+        { "id": "b", "label": "Machop" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q5",
+      "text": "Which Pokémon is a water type?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Squirtle" },
+        { "id": "b", "label": "Charmander" },
+        { "id": "c", "label": "Pidgey" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q6",
+      "text": "Which item is used to catch Pokémon?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Potion" },
+        { "id": "b", "label": "Poké Ball" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q7",
+      "text": "Which Pokémon is known for electricity?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Pikachu" },
+        { "id": "b", "label": "Geodude" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q8",
+      "text": "Which Pokémon evolves into Butterfree?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Caterpie" },
+        { "id": "b", "label": "Weedle" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q9",
+      "text": "Which Pokémon is a flying type?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Pidgey" },
+        { "id": "b", "label": "Diglett" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q10",
+      "text": "Which Pokémon is known for its singing?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Jigglypuff" },
+        { "id": "b", "label": "Meowth" }
+      ],
+      "correctOptionIds": ["a"]
+    }
+  ]
+}

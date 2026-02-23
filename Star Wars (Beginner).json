@@ -1,0 +1,126 @@
+{
+  "title": "Star Wars Trivia (Beginner Level)",
+  "defaultTimeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who is Luke Skywalker's father?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Obi-Wan Kenobi" },
+        { "id": "b", "label": "Darth Vader" },
+        { "id": "c", "label": "Yoda" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q2",
+      "text": "What color is Luke's lightsaber in *Return of the Jedi*?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Blue" },
+        { "id": "b", "label": "Green" },
+        { "id": "c", "label": "Red" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q3",
+      "text": "Who says the line 'Help me, Obi-Wan Kenobi. You're my only hope'?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Leia Organa" },
+        { "id": "b", "label": "Padmé Amidala" },
+        { "id": "c", "label": "Rey" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q4",
+      "text": "What is the name of Han Solo's ship?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "X-Wing" },
+        { "id": "b", "label": "Millennium Falcon" },
+        { "id": "c", "label": "Star Destroyer" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q5",
+      "text": "Which droid is gold and fluent in over six million forms of communication?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "R2-D2" },
+        { "id": "b", "label": "C-3PO" },
+        { "id": "c", "label": "BB-8" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q6",
+      "text": "What is the name of the desert planet where Anakin and Luke both grew up?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Tatooine" },
+        { "id": "b", "label": "Jakku" },
+        { "id": "c", "label": "Naboo" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q7",
+      "text": "Who trained Luke Skywalker in the ways of the Force?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Yoda" },
+        { "id": "b", "label": "Mace Windu" },
+        { "id": "c", "label": "Kylo Ren" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q8",
+      "text": "Which character famously said 'Do or do not. There is no try'?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Obi-Wan Kenobi" },
+        { "id": "b", "label": "Yoda" },
+        { "id": "c", "label": "Darth Vader" }
+      ],
+      "correctOptionIds": ["b"]
+    },
+    {
+      "id": "q9",
+      "text": "What is the name of the First Order’s supreme leader in *The Force Awakens*?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Snoke" },
+        { "id": "b", "label": "Palpatine" },
+        { "id": "c", "label": "Hux" }
+      ],
+      "correctOptionIds": ["a"]
+    },
+    {
+      "id": "q10",
+      "text": "Which character is known for saying 'It’s a trap!'?",
+      "imageUrl": "",
+      "timeLimitSeconds": 20,
+      "options": [
+        { "id": "a", "label": "Admiral Ackbar" },
+        { "id": "b", "label": "Lando Calrissian" },
+        { "id": "c", "label": "Chewbacca" }
+      ],
+      "correctOptionIds": ["a"]
+    }
+  ]
+}
